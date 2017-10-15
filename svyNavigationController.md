@@ -3,25 +3,9 @@
 <dl>
 <dt><a href="#NavigationController">NavigationController</a></dt>
 <dd></dd>
-</dl>
-
-## Functions
-
-<dl>
-<dt><a href="#NavigationHandler">NavigationHandler()</a></dt>
-<dd></dd>
-<dt><a href="#closeContext">closeContext(navigationContext)</a> ⇒ <code>Boolean</code></dt>
-<dd><p>Closes the specified context along with all forms currently opened in it.</p>
+<dt><a href="#NavigationHandler">NavigationHandler</a></dt>
+<dd><p>Used as interface for objects which can handle navigation requests (e.g. shell or main forms, etc.) to perform the actual opening, docking, closing, etc. of application forms.</p>
 </dd>
-<dt><a href="#closeCurrentForm">closeCurrentForm(navigationContext)</a> ⇒ <code>Boolean</code></dt>
-<dd><p>Closes the current/active form which is loaded in the specified context.</p>
-</dd>
-<dt><a href="#openFormInApplication">openFormInApplication(navigationItem, navigationContext)</a></dt>
-<dd></dd>
-<dt><a href="#openFormInDialog">openFormInDialog(navigationItem, navigationContext)</a></dt>
-<dd></dd>
-<dt><a href="#openFormInModalDialog">openFormInModalDialog(navigationItem, navigationContext)</a></dt>
-<dd></dd>
 </dl>
 
 <a name="NavigationController"></a>
@@ -123,14 +107,24 @@
 
 <a name="NavigationHandler"></a>
 
-## NavigationHandler()
+## NavigationHandler
+Used as interface for objects which can handle navigation requests (e.g. shell or main forms, etc.) to perform the actual opening, docking, closing, etc. of application forms.
+
+
+
+* [NavigationHandler](#NavigationHandler)
+    * [.closeContext(navigationContext)](#NavigationHandler+closeContext) ⇒ <code>Boolean</code>
+    * [.closeCurrentForm(navigationContext)](#NavigationHandler+closeCurrentForm) ⇒ <code>Boolean</code>
+    * [.openFormInApplication(navigationItem, navigationContext)](#NavigationHandler+openFormInApplication)
+    * [.openFormInDialog(navigationItem, navigationContext)](#NavigationHandler+openFormInDialog)
+    * [.openFormInModalDialog(navigationItem, navigationContext)](#NavigationHandler+openFormInModalDialog)
 
 
 * * *
 
-<a name="closeContext"></a>
+<a name="NavigationHandler+closeContext"></a>
 
-## closeContext(navigationContext) ⇒ <code>Boolean</code>
+### navigationHandler.closeContext(navigationContext) ⇒ <code>Boolean</code>
 Closes the specified context along with all forms currently opened in it.
 
 
@@ -142,9 +136,9 @@ Closes the specified context along with all forms currently opened in it.
 
 * * *
 
-<a name="closeCurrentForm"></a>
+<a name="NavigationHandler+closeCurrentForm"></a>
 
-## closeCurrentForm(navigationContext) ⇒ <code>Boolean</code>
+### navigationHandler.closeCurrentForm(navigationContext) ⇒ <code>Boolean</code>
 Closes the current/active form which is loaded in the specified context.
 
 
@@ -156,9 +150,9 @@ Closes the current/active form which is loaded in the specified context.
 
 * * *
 
-<a name="openFormInApplication"></a>
+<a name="NavigationHandler+openFormInApplication"></a>
 
-## openFormInApplication(navigationItem, navigationContext)
+### navigationHandler.openFormInApplication(navigationItem, navigationContext)
 **Throws**:
 
 - <code>Error</code> If the form could not be opened.
@@ -173,9 +167,9 @@ Closes the current/active form which is loaded in the specified context.
 
 * * *
 
-<a name="openFormInDialog"></a>
+<a name="NavigationHandler+openFormInDialog"></a>
 
-## openFormInDialog(navigationItem, navigationContext)
+### navigationHandler.openFormInDialog(navigationItem, navigationContext)
 **Throws**:
 
 - <code>Error</code> If the form could not be opened.
@@ -190,9 +184,9 @@ Closes the current/active form which is loaded in the specified context.
 
 * * *
 
-<a name="openFormInModalDialog"></a>
+<a name="NavigationHandler+openFormInModalDialog"></a>
 
-## openFormInModalDialog(navigationItem, navigationContext)
+### navigationHandler.openFormInModalDialog(navigationItem, navigationContext)
 **Throws**:
 
 - <code>Error</code> If the form could not be opened.
