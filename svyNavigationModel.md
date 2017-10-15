@@ -124,7 +124,6 @@ Gets the unique context ID.
 
 * [NavigationItem](#NavigationItem)
     * [.getCloseCallbackInfo()](#NavigationItem+getCloseCallbackInfo) ⇒ <code>Object</code>
-        * [~res](#NavigationItem+getCloseCallbackInfo..res) : <code>Object</code>
     * [.getCustomData()](#NavigationItem+getCustomData) ⇒ <code>\*</code>
     * [.getFormName()](#NavigationItem+getFormName) ⇒ <code>String</code>
     * [.getText()](#NavigationItem+getText) ⇒ <code>String</code>
@@ -143,13 +142,6 @@ Gets the unique context ID.
 
 ### navigationItem.getCloseCallbackInfo() ⇒ <code>Object</code>
 **Returns**: <code>Object</code> - The close callback information or null if a close callback is to assigned.  
-
-
-* * *
-
-<a name="NavigationItem+getCloseCallbackInfo..res"></a>
-
-#### getCloseCallbackInfo~res : <code>Object</code>
 
 
 * * *
