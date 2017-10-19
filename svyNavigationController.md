@@ -19,7 +19,6 @@
     * [.contextIsRegistered(context)](#NavigationController+contextIsRegistered) ⇒ <code>Boolean</code>
     * [.getContextById(contextId)](#NavigationController+getContextById) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
     * [.getFormInstanceContext(formInstanceName)](#NavigationController+getFormInstanceContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
-        * [~context](#NavigationController+getFormInstanceContext..context) : <code>scopes.svyNavigationModel.NavigationContext</code>
     * [.openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem], [addToRecentList])](#NavigationController+openInExistingContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
     * [.openInNewDialogContext(navigationItem, useModalDialog, [addToRecentList])](#NavigationController+openInNewDialogContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
     * [.openInNewStandardContext(navigationItem, [addToRecentList])](#NavigationController+openInNewStandardContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
@@ -86,13 +85,6 @@
 | Param | Type |
 | --- | --- |
 | formInstanceName | <code>String</code> | 
-
-
-* * *
-
-<a name="NavigationController+getFormInstanceContext..context"></a>
-
-#### getFormInstanceContext~context : <code>scopes.svyNavigationModel.NavigationContext</code>
 
 
 * * *
