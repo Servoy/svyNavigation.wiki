@@ -141,7 +141,7 @@ Gets the unique context ID.
 <a name="NavigationItem+getCloseCallbackInfo"></a>
 
 ### navigationItem.getCloseCallbackInfo() ⇒ <code>Object</code>
-**Returns**: <code>Object</code> - The close callback information or null if a close callback is to assigned.  
+**Returns**: <code>Object</code> - The close callback information or null if a close callback is not assigned.  
 
 
 * * *
@@ -183,8 +183,8 @@ Gets the name of the form associated with this navigation item.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| qualifiedMethodName | <code>String</code> | If null will clear the close callback information, otherwise must be a fully qualified method name (e.g. form.formname.methodname or scope.scopename.methodname). |
-| [arg] | <code>Object</code> | Argument which should be passed to the close callback. |
+| qualifiedMethodName | <code>String</code> | If null will clear the close callback information, otherwise must be a fully qualified method name (e.g. forms.formname.methodname or scopes.scopename.methodname). The close callback method signature must be callback(source: NavigationItem, arg: Object) |
+| [arg] | <code>Object</code> | Argument which should be passed to the close callback as second argument. |
 
 
 * * *
