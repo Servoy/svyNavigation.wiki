@@ -17,11 +17,11 @@
 <dd></dd>
 <dt><a href="#initializeDefaultController">initializeDefaultController(handler)</a></dt>
 <dd></dd>
-<dt><a href="#openInExistingContext">openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem], [addToRecentList])</a> ⇒ <code>scopes.svyNavigationModel.NavigationContext</code></dt>
+<dt><a href="#openInExistingContext">openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem])</a> ⇒ <code>scopes.svyNavigationModel.NavigationContext</code></dt>
 <dd></dd>
-<dt><a href="#openInNewDialogContext">openInNewDialogContext(navigationItem, useModalDialog, [addToRecentList])</a> ⇒ <code>scopes.svyNavigationModel.NavigationContext</code></dt>
+<dt><a href="#openInNewDialogContext">openInNewDialogContext(navigationItem, useModalDialog)</a> ⇒ <code>scopes.svyNavigationModel.NavigationContext</code></dt>
 <dd></dd>
-<dt><a href="#openInNewStandardContext">openInNewStandardContext(navigationItem, [addToRecentList])</a> ⇒ <code>scopes.svyNavigationModel.NavigationContext</code></dt>
+<dt><a href="#openInNewStandardContext">openInNewStandardContext(navigationItem)</a> ⇒ <code>scopes.svyNavigationModel.NavigationContext</code></dt>
 <dd></dd>
 <dt><a href="#registerFormInstance">registerFormInstance(formInstanceName, context)</a></dt>
 <dd></dd>
@@ -117,7 +117,7 @@
 
 <a name="openInExistingContext"></a>
 
-## openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem], [addToRecentList]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+## openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
 **Returns**: <code>scopes.svyNavigationModel.NavigationContext</code> - The context in which the item was opened or null if the item could not be opened. Note that the result context may be different from the specified input one.  
 
 
@@ -126,14 +126,13 @@
 | navigationContext | <code>scopes.svyNavigationModel.NavigationContext</code> | 
 | navigationItem | <code>scopes.svyNavigationModel.NavigationItem</code> | 
 | [replaceCurrentItem] | <code>Boolean</code> | 
-| [addToRecentList] | <code>Boolean</code> | 
 
 
 * * *
 
 <a name="openInNewDialogContext"></a>
 
-## openInNewDialogContext(navigationItem, useModalDialog, [addToRecentList]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+## openInNewDialogContext(navigationItem, useModalDialog) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
 **Returns**: <code>scopes.svyNavigationModel.NavigationContext</code> - The context in which the item was opened or null if the item could not be opened.  
 
 
@@ -141,21 +140,19 @@
 | --- | --- |
 | navigationItem | <code>scopes.svyNavigationModel.NavigationItem</code> | 
 | useModalDialog | <code>Boolean</code> | 
-| [addToRecentList] | <code>Boolean</code> | 
 
 
 * * *
 
 <a name="openInNewStandardContext"></a>
 
-## openInNewStandardContext(navigationItem, [addToRecentList]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+## openInNewStandardContext(navigationItem) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
 **Returns**: <code>scopes.svyNavigationModel.NavigationContext</code> - The context in which the item was opened or null if the item could not be opened.  
 
 
 | Param | Type |
 | --- | --- |
 | navigationItem | <code>scopes.svyNavigationModel.NavigationItem</code> | 
-| [addToRecentList] | <code>Boolean</code> | 
 
 
 * * *

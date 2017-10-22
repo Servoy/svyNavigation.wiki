@@ -19,9 +19,9 @@
     * [.contextIsRegistered(context)](#NavigationController+contextIsRegistered) ⇒ <code>Boolean</code>
     * [.getContextById(contextId)](#NavigationController+getContextById) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
     * [.getFormInstanceContext(formInstanceName)](#NavigationController+getFormInstanceContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
-    * [.openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem], [addToRecentList])](#NavigationController+openInExistingContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
-    * [.openInNewDialogContext(navigationItem, useModalDialog, [addToRecentList])](#NavigationController+openInNewDialogContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
-    * [.openInNewStandardContext(navigationItem, [addToRecentList])](#NavigationController+openInNewStandardContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+    * [.openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem])](#NavigationController+openInExistingContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+    * [.openInNewDialogContext(navigationItem, useModalDialog)](#NavigationController+openInNewDialogContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+    * [.openInNewStandardContext(navigationItem)](#NavigationController+openInNewStandardContext) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
     * [.registerFormInstance(formInstanceName, context)](#NavigationController+registerFormInstance)
     * [.unregisterFormInstance(formInstanceName)](#NavigationController+unregisterFormInstance)
     * [new NavigationController(handler)](#new_NavigationController_new)
@@ -91,7 +91,7 @@
 
 <a name="NavigationController+openInExistingContext"></a>
 
-### navigationController.openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem], [addToRecentList]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+### navigationController.openInExistingContext(navigationContext, navigationItem, [replaceCurrentItem]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
 **Returns**: <code>scopes.svyNavigationModel.NavigationContext</code> - The context in which the item was opened or null if the item could not be opened. Note that the result context may be different from the specified input one.  
 
 
@@ -100,14 +100,13 @@
 | navigationContext | <code>scopes.svyNavigationModel.NavigationContext</code> | 
 | navigationItem | <code>scopes.svyNavigationModel.NavigationItem</code> | 
 | [replaceCurrentItem] | <code>Boolean</code> | 
-| [addToRecentList] | <code>Boolean</code> | 
 
 
 * * *
 
 <a name="NavigationController+openInNewDialogContext"></a>
 
-### navigationController.openInNewDialogContext(navigationItem, useModalDialog, [addToRecentList]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+### navigationController.openInNewDialogContext(navigationItem, useModalDialog) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
 **Returns**: <code>scopes.svyNavigationModel.NavigationContext</code> - The context in which the item was opened or null if the item could not be opened.  
 
 
@@ -115,21 +114,19 @@
 | --- | --- |
 | navigationItem | <code>scopes.svyNavigationModel.NavigationItem</code> | 
 | useModalDialog | <code>Boolean</code> | 
-| [addToRecentList] | <code>Boolean</code> | 
 
 
 * * *
 
 <a name="NavigationController+openInNewStandardContext"></a>
 
-### navigationController.openInNewStandardContext(navigationItem, [addToRecentList]) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
+### navigationController.openInNewStandardContext(navigationItem) ⇒ <code>scopes.svyNavigationModel.NavigationContext</code>
 **Returns**: <code>scopes.svyNavigationModel.NavigationContext</code> - The context in which the item was opened or null if the item could not be opened.  
 
 
 | Param | Type |
 | --- | --- |
 | navigationItem | <code>scopes.svyNavigationModel.NavigationItem</code> | 
-| [addToRecentList] | <code>Boolean</code> | 
 
 
 * * *

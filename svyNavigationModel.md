@@ -263,7 +263,7 @@ Sets the name of the form associated with this navigation item.
 | --- | --- |
 | Standard | <code>STANDARD</code> | 
 | Dialog | <code>DIALOG</code> | 
-| ModalDialog | <code>ModalDialog</code> | 
+| ModalDialog | <code>MODAL_DIALOG</code> | 
 
 
 * * *
