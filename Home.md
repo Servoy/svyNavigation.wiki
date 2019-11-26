@@ -5,7 +5,8 @@
 * [Quick Start](#quick-start)
   - [Init the Menu](#init-the-menu)
   - [Init the Navbar](#init-the-navbar)
-
+* [Global Search](#global-search)
+* [Navigate API](#navigate-api)
 
 The svyNavigation module provides API and UX patterns for navigation.
 
@@ -126,5 +127,4 @@ function onHide(event) {
 }
 ```
 
-# Custom Menu Item IDs
-
+# Navigate API
