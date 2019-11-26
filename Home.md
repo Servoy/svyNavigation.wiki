@@ -105,6 +105,10 @@ function onNavbarMenuItemClicked(event, menuItem) {
 
 # Global Search
 
+The Navbar may include an input field to be used as global search (see Init the Navbar above); the visible can register a listener for a global search trigger, this way the visible form can react to any user input from the search box in Navbar.
+
+Make sure to remove the listener when the form is hidden.
+
 ```
 function onShow(firstShow, event) {
 	// listen for a global search event
@@ -121,7 +125,6 @@ function onHide(event) {
 	return true
 }
 ```
-
 
 # Custom Menu Item IDs
 
