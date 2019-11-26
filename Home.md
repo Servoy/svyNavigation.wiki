@@ -3,8 +3,8 @@
 **Table of Contents**
 
 * [Quick Start](#quick-start)
-  - [svyNavigationUX](#svyNavigationUX)
-  - [Init Toolbar Object](#init-toolbar-object)
+  - [Init the Menu](#init-the-menu)
+  - [Init the Navbar](#init-the-navbar)
 
 
 The svyNavigation module provides API and UX patterns for navigation.
@@ -102,3 +102,26 @@ function onNavbarMenuItemClicked(event, menuItem) {
 	}
 }
 ```
+
+# Global Search
+
+```
+function onShow(firstShow, event) {
+	// listen for a global search event
+	scopes.svyNavigationUX.addGlobalSearchListener(globalSearchListener);
+}
+
+function globalSearchListener(searchText) {
+	// perform a search
+}
+
+function onHide(event) {
+	// stop listening when hiding the form
+	scopes.svyNavigationUX.removeGlobalSearchListener(globalSearchListener)
+	return true
+}
+```
+
+
+# Custom Menu Item IDs
+
