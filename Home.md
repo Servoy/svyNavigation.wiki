@@ -10,7 +10,7 @@
 * [Navigation Events](#navigation-events)
   - [Open with Data Selection](#open-with-data-selection)
   - [Open with Custom Data](#open-with-custom-data)
-* [Custom Navigation (no use of svyNavigationUX)](custom-navigation-no-use-of-svyNavigationUX)
+* [Custom Navigation (no use of svyNavigationUX)](#custom-navigation-no-use-of-svynavigationux)
 
 The svyNavigation module provides API and UX patterns for navigation.
 
