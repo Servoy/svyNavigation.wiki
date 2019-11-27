@@ -11,6 +11,7 @@
   - [Open with Data Selection](#open-with-data-selection)
   - [Open with Custom Data](#open-with-custom-data)
 * [Custom Navigation (no use of svyNavigationUX)](#custom-navigation-no-use-of-svynavigationux)
+* [Navigation History](#navigation-history)
 
 The svyNavigation module provides API and UX patterns for navigation.
 
@@ -241,4 +242,18 @@ function onOpenHandler(event) {
         application.showForm(item.getFormName());
     }
 }
+```
+
+# Navigation History
+
+The Navigation Items the user has navigated to are tracked in a history stack.
+Is possible to navigate back and forth the Navigation Items in history using the svyNavigationHistory scope API.
+
+```
+	// set max history: default 500
+	scopes.svyNavigationHistory.setMaxHistoryLength(100);
+
+	scopes.svyNavigationHistory.historyBack();
+	scopes.svyNavigationHistory.historyNext();
+
 ```
