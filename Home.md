@@ -6,7 +6,11 @@
   - [Init the Menu](#init-the-menu)
   - [Init the Navbar](#init-the-navbar)
 * [Global Search](#global-search)
-* [Navigate API](#navigate-api)
+* [Navigation API](#navigate-api)
+* [Navigation Events](#navigation-events)
+  - [Open with Data Selection](#open-with-data-selection)
+  - [Open with Custom Data](#open-with-custom-data)
+* [Custom Navigation (no use of svyNavigationUX)](custom-navigation-no-use-of-svyNavigationUX)
 
 The svyNavigation module provides API and UX patterns for navigation.
 
@@ -221,7 +225,7 @@ function onOpen(event) {
 scopes.svyNavigation.removeNavigationListener(onOpen);
 ```
 
-# Custom Navigation without templates
+# Custom Navigation (no use of svyNavigationUX)
 If you are not using none of the navigation template from svyNavigationUX you will need to register for the Navigation Event and react to the AFTER_OPEN event to switch the visible form.
 
 
