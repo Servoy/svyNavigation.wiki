@@ -6,7 +6,7 @@
   - [Init the Menu](#init-the-menu)
   - [Init the Navbar](#init-the-navbar)
 * [Global Search](#global-search)
-* [Navigation API](#navigate-api)
+* [Navigation API](#navigation-api)
 * [Navigation Events](#navigation-events)
   - [Open with Data Selection](#open-with-data-selection)
   - [Open with Custom Data](#open-with-custom-data)
