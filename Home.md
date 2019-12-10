@@ -86,7 +86,6 @@ function loadNavbarItems() {
 	menuItem = elements.navbar.createMenuItem('User', 'USER-SETTINGS', 'RIGHT');
 	menuItem.displayType = 'MENU_ITEM';
 	menuItem.iconName = 'fas fa-user';
-	menuItems.push(menuItem);
 
         // add a sub-item
 	var logoutMenuItem = elements.navbar.createMenuItem('Logout', 'LOGOUT');
