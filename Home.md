@@ -38,7 +38,7 @@ Navigation templates are available as base forms within the svyNavigationUX  mod
 function loadMenuItems() {
 	var menuItems = [];
 
-	/** @type {CustomType<servoyextra-sidenav.MenuItem} */
+	/** @type {CustomType<servoyextra-sidenav.MenuItem>} */
 	var menuItem = new Object();
 	menuItem.id = "homeDashboard";
 	menuItem.text = "DASHBOARD"
