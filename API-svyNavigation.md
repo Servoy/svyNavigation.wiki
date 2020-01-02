@@ -348,13 +348,17 @@ scopes.svyNavigation.open(item);
 
 ## removeNavigationListener(listener) ⇒ <code>Boolean</code>
 
-**Example&lt;pre&gt;**: scopes.svyNavigation.removeNavigationListener(onOpen);
-</pre>  
 
 | Param | Type |
 | --- | --- |
 | listener | <code>function</code> | 
 
+**Example**  
+```js
+<pre>
+scopes.svyNavigation.removeNavigationListener(onOpen);
+</pre>
+```
 
 * * *
 
