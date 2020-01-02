@@ -21,7 +21,7 @@
 <dt><a href="#open">open(itemOrID, [dataToShow], [dataSelectionType])</a> ⇒ <code>Boolean</code></dt>
 <dd><p>Opens the navigation item. 
 If the item already exists in the stack, then all items after the specified item are closed
-beforeClose event will be fired allowing a chance to rect or cancel
+beforeClose event will be fired allowing a chance to react or cancel
 afterOpen will fire allowing UIs to update</p>
 </dd>
 <dt><a href="#removeNavigationListener">removeNavigationListener(listener)</a> ⇒ <code>Boolean</code></dt>
@@ -186,10 +186,10 @@ Sets the name of the form associated with this navigation item.
 
 **Properties**
 
-| Name | Default |
-| --- | --- |
-| BEFORE_CLOSE | <code>before-close</code> | 
-| AFTER_OPEN | <code>after-open</code> | 
+| Name | Default | Description |
+| --- | --- | --- |
+| BEFORE_CLOSE | <code>before-close</code> | register for navigation event to listen for this event (@see addNavigationListener) beforeClose event will be fired before navigating allowing a chance to react or cancel |
+| AFTER_OPEN | <code>after-open</code> | register for navigation event to listen for this event (@see addNavigationListener) afterOpen event will be fired when a navigation item has been opened; react to the after_open event to implement your navigation |
 
 
 * * *
@@ -311,7 +311,7 @@ Gets the version of this module
 ## open(itemOrID, [dataToShow], [dataSelectionType]) ⇒ <code>Boolean</code>
 Opens the navigation item. 
 If the item already exists in the stack, then all items after the specified item are closed
-beforeClose event will be fired allowing a chance to rect or cancel
+beforeClose event will be fired allowing a chance to react or cancel
 afterOpen will fire allowing UIs to update
 
 
