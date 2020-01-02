@@ -218,7 +218,14 @@ The chosen selection type is passed to the open function [open](@link open) [aft
 
 ## addNavigationListener(listener)
 
-**Example&lt;pre&gt;**: // register for navigation event
+
+| Param | Type |
+| --- | --- |
+| listener | <code>function</code> | 
+
+**Example**  
+```js
+<pre> // register for navigation event
 scopes.svyNavigation.addNavigationListener(onOpen);
 
 function onOpen(event) {
@@ -264,12 +271,8 @@ function onOpen(event) {
 	return true;
 }
 
-</pre>  
-
-| Param | Type |
-| --- | --- |
-| listener | <code>function</code> | 
-
+</pre>
+```
 
 * * *
 
