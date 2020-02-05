@@ -22,7 +22,7 @@ This module svyNavigationUX provides ready to use single page navigation templat
 Include the module svyNavigationUX as module of your solution.
 Navigation templates are available as base forms within the svyNavigationUX  module.
 
-* Create your single page navigation form extending one of the forms available in svyNavigationUX module
+* Create your single page navigation form extending the svyNavigationUX$Sidenav form available in svyNavigationUX module
 * In your newly created navigation form, set the first form to be viewed as the containedForm of the _sidenav_ element.
 * [Optional] Customize the _navbar_ element adding your own brandlogo.
 
