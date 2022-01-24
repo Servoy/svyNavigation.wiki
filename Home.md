@@ -5,6 +5,7 @@
 * [Quick Start](#quick-start)
   - [Init the Menu](#init-the-menu)
   - [Init the Navbar](#init-the-navbar)
+* [Templates](#new-templates) **NEW**
 * [Global Search](#global-search)
 * [Navigation API](#navigation-api)
 * [Navigation Events](#navigation-events)
@@ -107,6 +108,26 @@ function onNavbarMenuItemClicked(event, menuItem) {
 	}
 }
 ```
+
+# *New Templates
+
+Available since v1.2.0
+
+The svyNavigationUX module currently comes with 3 different templates. Create your single page navigation form extending any of the following template form available in svyNavigationUX module.
+
+- **svyNavigationUX$Sidenav** : standard template suitable for desktop and tablets.<br/> 
+It has a top Navbar and a Side Menu.
+
+- **svyNavigationUX$SidenavMobile** : suitable for mobile platforms.<br/>
+It has a Side menu which slides in and out from the side.<br/>
+It's Side menu can be initiated following similar steps of [Init the Menu](#init-the-menu).
+
+- **svyNavigationUX$NavbarMobile** : suitable for mobile as well all other platforms.<br/>
+It has a collapsible Navbar which can fit both on narrow mobile screens and larger desktop screens.<br/>
+It's Navbar menu can be initiated following similar steps of [Init the Navbar](#init-the-navbar).
+
+To use any of the 3 templates, follow same steps from the Quick Start guide.
+
 
 # Global Search
 
