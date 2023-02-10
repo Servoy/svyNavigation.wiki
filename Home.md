@@ -2,17 +2,17 @@
 
 **Table of Contents**
 
-* [Quick Start](#quick-start)
-  - [Init the Menu](#init-the-menu)
-  - [Init the Navbar](#init-the-navbar)
-* [Templates](#new-templates) **NEW**
-* [Global Search](#global-search)
-* [Navigation API](#navigation-api)
-* [Navigation Events](#navigation-events)
-  - [Open with Data Selection](#open-with-data-selection)
-  - [Open with Custom Data](#open-with-custom-data)
-* [Custom Navigation (no use of svyNavigationUX)](#custom-navigation-no-use-of-svynavigationux)
-* [Navigation History](#navigation-history)
+- [Quick Start](#quick-start)
+		- [Init the Menu](#init-the-menu)
+		- [Init the Navbar](#init-the-navbar)
+- [\*New Templates](#new-templates)
+- [Global Search](#global-search)
+- [Navigation API](#navigation-api)
+		- [Open with Data Selection](#open-with-data-selection)
+		- [Open with Custom Data](#open-with-custom-data)
+- [Navigation Events](#navigation-events)
+- [Custom Navigation (no use of svyNavigationUX)](#custom-navigation-no-use-of-svynavigationux)
+- [Navigation History](#navigation-history)
 
 The svyNavigation module provides API and UX patterns for navigation.
 
@@ -27,9 +27,9 @@ Navigation templates are available as base forms within the svyNavigationUX  mod
 * In your newly created navigation form, set the first form to be viewed as the containedForm of the _sidenav_ element.
 * [Optional] Customize the _navbar_ element adding your own brandlogo.
 
-![Extend Nav Template](https://content.screencast.com/users/paronne/folders/Jing/media/00b0dc25-ddd5-43d1-88ef-f9eada55ca0a/2019-11-26_1119.png)
+![Extend Nav Template](https://github.com/Servoy/svyNavigation/wiki/screenshots/extend-form.png)
 
-![Single Page Navigation](https://content.screencast.com/users/paronne/folders/Jing/media/627394f5-6a7a-4909-9c7d-b3a7dd2f664c/2019-11-26_1147.png)
+![Single Page Navigation](https://github.com/Servoy/svyNavigation/wiki/screenshots/sidenav.png)
 
 ### Init the Menu
 
